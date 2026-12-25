@@ -1,5 +1,7 @@
 # grocery-aisle-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ricco020-grocery-aisle-mcp-0960e8eb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ricco020-grocery-aisle-mcp-0960e8eb)
+
 A small [Model Context Protocol](https://modelcontextprotocol.io) server that sorts a grocery list by supermarket section, in the order you walk the store, and tells you where hard-to-find items usually are.
 
 - One Python file, standard library only (Python 3.8+), runs over stdio.
